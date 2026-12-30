@@ -1,0 +1,13 @@
+{
+  "name": "Viaje a Brasil",
+  "short_name": "Viaje",
+  "lang": "es",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e3eeeb",
+  "theme_color": "#e3eeeb",
+  "icons": [
+    { "src": "icono-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
